@@ -19,20 +19,20 @@ US-10 | As a QA engineer, I want tests and CI/CD pipelines to ensure robust and 
 HIGH-LEVEL DESIGN (HLD)
 🧱 Component Breakdown
 
-[Spring Boot Microservices]  -->  [Kafka Topic: log-stream]  -->  [Kafka Consumer API (Spring)]
-                                          |
-                                          v
-                                [AI Engine (FastAPI + ML)]
-                                          |
-                               ----------------------------
-                              |                            |
-                [PostgreSQL: anomaly metadata]      [Elasticsearch: full log index]
-                              |
-                              v
-                      [Alert Service: Email + Slack]
-                              |
-                              v
-                [React + Tailwind Dashboard (OAuth2 Protected)]
+`[Spring Boot Microservices]  -->  [Kafka Topic: log-stream]  -->  [Kafka Consumer API (Spring)]`
+                                          `|`
+                                          `v`
+                                `[AI Engine (FastAPI + ML)]`
+                                          `|`
+                               `----------------------------`
+                              `|                            |`
+                `[PostgreSQL: anomaly metadata]      [Elasticsearch: full log index]`
+                              `|`
+                              `v`
+                      `[Alert Service: Email + Slack]`
+                              `|`
+                              `v`
+                `[React + Tailwind Dashboard (OAuth2 Protected)]`
 
 
 🔒 Security Architecture
@@ -48,4 +48,3 @@ HIGH-LEVEL DESIGN (HLD)
 * SES or Slack Webhook for anomaly alerts
 * CloudWatch + Prometheus + Grafana for monitoring
 
-LOW-LEVEL DESIGN (LLD)
